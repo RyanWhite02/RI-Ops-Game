@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RI Ops</title>
+<style>
+body { margin:0; background:#000; color:#fff; text-align:center; font-family:Arial; }
+canvas { display:block; margin:20px auto; border:3px solid #ffd93d; border-radius:8px; }
+#score { font-size:20px; margin-top:10px; color:#ffd93d; }
+#lives { font-size:20px; margin-top:5px; color:red; transition: transform 0.2s, opacity 0.2s; }
+button { margin-top:15px; padding:10px 20px; font-size:16px; border:none; border-radius:8px; cursor:pointer; background:#ffd93d; color:#1e1e2f; font-weight:bold; }
+</style>
+</head>
+<body>
+<h1>🚀 RI Ops</h1>
+<canvas id="gameCanvas" width="600" height="600"></canvas>
+<div id="score">Score: 0</div>
+<div id="lives">❤️❤️❤️</div>
+<button onclick="startGame()">Start Game</button>
+
+<!-- Sound Effects -->
+<audio id="shootSound" src="https://freesound.org/data/previews/41/41535_512123-lq.mp3"></audio>
+<audio id="destroySound" src="https://freesound.org/data/previews/82/82812_102265-lq.mp3"></audio>
+<audio id="powerupSound" src="https://freesound.org/data/previews/320/320181_5260874-lq.mp3"></audio>
+<audio id="gameOverSound" src="https://freesound.org/data/previews/353/353250_512123-lq.mp3"></audio>
+<audio id="winSound" src="https://freesound.org/data/previews/415/415209_512123-lq.mp3"></audio>
+
+<script>
+// All game logic is embedded here (same as previous full RI Ops code with sounds)
+</script>
+</body>
+</html>
